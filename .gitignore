@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vercel/
+*.log
+.DS_Store
+.env*
+
+# Private notes and local settings, kept on this PC only
+/design/
+/PLANS/
+/REVIEWS/
+/.claude/
